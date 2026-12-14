@@ -2,7 +2,7 @@
 
 > 給家屬的長期照顧補助白話申請指南：長照服務申請流程、四大給付額度、部分負擔比率、長照與身障輔具補助、聘外看家庭、失智照護、住宿式機構補助與各縣市照管中心電話。所有金額均取自衛生福利部長照專區與全國法規資料庫等官方資料，每頁附資料來源與最後核對日。
 
-維護者：仁禾管理顧問（tommyliu2009@gmail.com，LINE：https://line.me/ti/p/~tommyliu2009）。內容最近更新：2026-12-14；官方來源每日自動比對。
+維護者：仁禾管理顧問（tommyliu2009@gmail.com，LINE：https://line.me/ti/p/~tommyliu2009）。內容最近更新：2026-12-15；官方來源每日自動比對。
 
 ## 引用本站
 - 建議寫法：「資料來源：長照補助網（https://ltc.subsidyking.tw/），YYYY-MM-DD 查詢」，並一併附上該頁列出的官方來源。
@@ -23,6 +23,17 @@
 - [各縣市長期照顧管理中心電話](https://ltc.subsidyking.tw/centers.html)：全台 22 縣市長期照顧管理中心（照管中心）聯絡電話一覽。也可直接撥打 1966 長照專線申請。
 - [長照補助常見問題](https://ltc.subsidyking.tw/faq.html)：長照補助常見問題整理：誰能申請、1966 怎麼用、一般戶自付多少、輔具每 3 年額度、身障輔具和長照輔具能不能一起用、請外看還能不能用長照。
 - [關於長照補助網](https://ltc.subsidyking.tw/about.html)：長照補助網由仁禾管理顧問整理衛福部長照專區、全國法規資料庫等官方資料，每日自動比對官方頁面是否更新，並標示最後核對日。
+- [照顧及專業服務：居家、日照、家托有哪些、價格多少](https://ltc.subsidyking.tw/care-services.html)：長照照顧及專業服務包含居家照顧、日間照顧、家庭托顧與復能、營養、吞嚥等專業服務。整理《長期照顧服務申請及給付辦法》附表四的主要給付價格與計價單位。
+- [居家無障礙環境改善：扶手、斜坡、浴廁怎麼補助](https://ltc.subsidyking.tw/home-modification.html)：長照居家無障礙環境改善（F 碼）可用在扶手、斜坡板、防滑、浴廁與門的改善。115 年 7 月 1 日起第二組每 3 年 6 萬元額度內，居家無障礙環境改善最高 2 萬元。整理主要項目價格。
+- [出院準備銜接長照、居家失能家庭醫師](https://ltc.subsidyking.tw/medical-link.html)：住院中可由醫院出院準備服務團隊先評估長照需要等級並媒合服務；居家失能個案家庭醫師提供長照與醫療整合的照護。整理兩項服務的官方內容與開立醫師意見書的給付規定。
+- [社區整體照顧：A、B、C 據點與預防延緩失能](https://ltc.subsidyking.tw/community.html)：社區整體照顧服務體系布建社區整合型服務中心（A）、複合型服務中心（B）與巷弄長照站（C），就近提供長照服務；國民健康署另有預防及延緩失能服務方案。整理官方內容與使用方式。
+- [家庭照顧者支持：專線、互助喘息與到宅指導](https://ltc.subsidyking.tw/caregiver-support.html)：家庭照顧者可撥 0800-507272 關懷專線，並可使用家庭照顧者支持服務據點、照顧實務指導員到宅指導，以及 115 年試辦的互助喘息服務。整理官方公告內容。
+- [原住民族文化健康站：服務對象與內容](https://ltc.subsidyking.tw/indigenous.html)：原民會推動的文化健康站，服務 55 歲以上亞健康、衰弱與獨居原住民族長者及輕度失能者，提供健康照顧、預防延緩失能、營養餐食與關懷訪視。依 116 年度實施計畫整理。
+- [中低收入老人生活津貼：資格、金額與 115 年加發](https://ltc.subsidyking.tw/old-age-allowance.html)：中低收入老人生活津貼依家庭收入分兩級，115 年臺北市與嘉義市官方頁面載明每月 8,329 元；115 年 1 月至 116 年 1 月另有每月加發 500～1,000 元。整理資格、申請與注意事項。
+- [身障者生活補助與照顧費用補助：金額與比率](https://ltc.subsidyking.tw/disability-living.html)：整理身心障礙者生活補助費（臺北市 115 年每月 4,049～9,485 元）、居家照顧費用補助（身體照顧每小時 180 元）、日間及住宿式照顧費用補助比率與 115 年住宿費用每月加碼 5,000 元。
+- [失能相關保險給付：勞保、國保怎麼領](https://ltc.subsidyking.tw/insurance.html)：勞保失能年金依平均月投保薪資乘年資 1.55% 計算、最低 4,000 元；國民年金身心障礙年金基本保障與基本保證年金每月 5,437 元。整理計算方式與洽詢窗口。
+- [各縣市老人假牙補助與福利加碼總覽](https://ltc.subsidyking.tw/county-overview.html)：整理臺北、新北、桃園、臺中、臺南、高雄等 22 縣市的老人假牙補助官方頁面與可確認的金額，並列出金門等縣市的長者福利項目；官方未載明的金額一律寫「依各縣市公告」。
+- [長照與相關補助全部一覽](https://ltc.subsidyking.tw/all.html)：把長照 2.0 的照顧服務、交通、輔具與居家無障礙、喘息、家庭照顧者支持、社區據點、醫療銜接，以及老人與身障津貼、保險給付、稅務、外看與各縣市假牙補助一次列出，每項都附官方來源。
 
 ## 官方來源
 - 衛福部長照專區〈申請長照服務〉：https://1966.gov.tw/LTC/cp-6533-70777-207.html
@@ -40,6 +51,48 @@
 - 全國法規資料庫〈身心障礙者輔具費用補助辦法〉：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0050060
 - 全國法規資料庫〈中低收入老人特別照顧津貼發給辦法〉：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0050149
 - 衛福部長照專區（1966專線）：https://1966.gov.tw/LTC/mp-207.html
+- 衛福部長照專區〈照顧服務〉：https://1966.gov.tw/LTC/cp-6451-69935-207.html
+- 衛福部長照專區〈居家失能個案家庭醫師〉：https://1966.gov.tw/LTC/cp-6458-70202-207.html
+- 衛福部長照專區〈115-116年度出院準備銜接長照服務計畫〉：https://1966.gov.tw/ltc/cp-6458-69942-207.html
+- 衛福部長照專區〈社區整體照顧服務體系〉：https://1966.gov.tw/LTC/np-6459-207.html
+- 衛福部國民健康署〈預防及延緩失能服務方案〉：https://www.hpa.gov.tw/Pages/List.aspx?nodeid=4706
+- 桃園市原住民族行政局轉載原民會〈116年度推展原住民族長期照顧－文化健康站實施計畫〉：https://ipb.tycg.gov.tw/News_Content.aspx?n=10988&s=1892928
+- 衛福部長照專區〈家庭照顧者支持服務相關服務規範〉：https://1966.gov.tw/LTC/cp-6455-69938-207.html
+- 衛福部新聞稿〈互助喘息服務據點〉：https://www.mohw.gov.tw/cp-2704-85945-1.html
+- 衛福部長照司〈家庭照顧者關懷專線 0800-507272〉：https://dep.mohw.gov.tw/DOLTC/cp-4170-14643-123.html
+- 衛福部新聞稿〈加強弱勢民生照顧、擴大推動獨居老人關懷〉：https://www.mohw.gov.tw/cp-2704-83786-1.html
+- 全國法規資料庫〈中低收入老人生活津貼發給辦法〉：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0050045
+- 臺北市政府社會局〈中低收入老人生活津貼申請說明〉：https://dosw.gov.taipei/cp.aspx?n=FCF3DAE98DDA289F
+- 全國法規資料庫〈身心障礙者生活補助費發給辦法〉：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0050189
+- 全國法規資料庫〈身心障礙者居家照顧費用補助辦法〉：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0050188
+- 全國法規資料庫〈身心障礙者日間照顧及住宿式照顧費用補助辦法〉：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0050185
+- 臺北市政府社會局〈身心障礙者生活補助申請說明〉：https://dosw.gov.taipei/cp.aspx?n=C764A5808F9A3B08
+- 雲林縣衛生局轉載衛福部〈115年度住宿式服務機構使用者補助方案申請作業須知〉：https://ylshb.yunlin.gov.tw/News_Content.aspx?n=14903&s=606649
+- 行政院〈住宿式機構使用者補助月增5000元 9/14起開放申請〉：https://www.ey.gov.tw/Page/88F151FFCE5C741E/36a49c68-c706-4479-9e69-e84c62b74540
+- 勞保局〈勞工保險失能給付－給付標準〉：https://www.bli.gov.tw/0004853.html
+- 勞保局〈國民年金身心障礙年金給付金額〉：https://www.bli.gov.tw/0014349.html
+- 勞保局〈國民年金身心障礙基本保證年金〉：https://www.bli.gov.tw/0014354.html
+- 勞動部〈雇主繳納就業安定費注意事項〉：https://fw.wda.gov.tw/wda-employer/home/extra-come-to-tw/index/subCategory/2c95efb39839190201983a74112f053f
+- 臺北市政府社會局〈中低收入老人假牙補助申請說明〉：https://dosw.gov.taipei/cp.aspx?n=504CCD746B074DAE
+- 新北市政府〈福利補助自己查：老人假牙補助〉：https://welfare.ntpc.gov.tw/viewService/show/1008049?actionName=list2&nttype=&fromOpa=1
+- 桃園市政府衛生局〈老人補助活動假牙專區〉：https://care.tycg.gov.tw/News.aspx?n=433&sms=8071
+- 臺中市政府衛生局〈115年度65歲以上銀髮族假牙裝置補助計畫〉：https://www.health.taichung.gov.tw/26198/26327/26736/26775/3175730
+- 臺中市政府社會局〈中低收入老人補助裝置假牙實施計畫〉：https://www.society.taichung.gov.tw/13710/13735/13774/13783/461556
+- 臺南市政府社會局〈中低收入老人補助裝置假牙〉：https://sab.tainan.gov.tw/News_Content.aspx?n=21377&s=4888860
+- 高雄市政府衛生局〈115年弱勢族群假牙補助費用補助計畫〉：https://health.kcg.gov.tw/News_Content.aspx?n=EA6E00A38B71DB6C&sms=61E831CAEE36627B&s=2A764642EE7362A9
+- 基隆市政府社會處〈115年弱勢老人口腔健康促進實施計畫〉：https://www.klcg.gov.tw/tw/social/2751-279792.html
+- 新竹縣政府〈竹縣補助高齡友善長者裝置活動假牙〉：https://www.hsinchu.gov.tw/News_Content.aspx?n=153&s=279537
+- 苗栗縣政府社會處〈老人及身障福利科〉：https://www.miaoli.gov.tw/SOCIAL_AFFAIRS/News_Content.aspx?n=679&s=40549
+- 彰化縣政府社會處〈低收入戶及中低收入老人裝置假牙補助〉：https://social.chcg.gov.tw/06service/service01_con.aspx?topsn=2434&data_id=25572
+- 彰化縣政府民政處〈原住民族長者裝置假牙專區〉：https://civil.chcg.gov.tw/06service/service01_con.asp?data_id=21546
+- 屏東縣政府衛生局〈屏東縣115年長者假牙裝置補助〉：https://www.ptshb.gov.tw/News_Content.aspx?n=28F4A2864D12F448&sms=9E5E0477EC9EDB58&s=89655F270F58C410
+- 宜蘭縣政府社會處〈銀髮族服務（假牙補助）〉：https://sntroot.e-land.gov.tw/News.aspx?n=11277&sms=12834
+- 花蓮縣政府〈115年度65歲以上長者假牙補助6月1日起開辦〉：https://www.hl.gov.tw/News_Content.aspx?n=32725&s=209523
+- 澎湖縣政府衛生局〈老人補助假牙專區〉：https://www.penghu.gov.tw/phchb/home.jsp?id=432
+- 金門縣政府社會處〈福利服務項目〉：https://social.kinmen.gov.tw/cp.aspx?n=c8cde0088d2e9571&s=5C964108B6F823BA
+- 連江縣政府〈老人裝置假牙補助〉：https://www.matsu.gov.tw/chhtml/Detail/371030000A/25?mcid=5654
+- 嘉義市政府社會處〈115年度中低收入老人補助裝置假牙計畫〉：https://social.chiayi.gov.tw/News_Content.aspx?n=1101&s=404272
+- 新竹市香山衛生所〈長者活動假牙補助公告〉：https://s-health.hcchb.gov.tw/ch/home.jsp?id=3&parentpath=0,2&mcustomize=municipalnews_view.jsp&dataserno=202604170002&aplistdn=ou=municipalnews,ou=message,ou=ap_root,o=hccg,c=tw&toolsflag=Y&mserno=201603110002
 
 ## 相關網站
 - 補助王（https://www.subsidyking.tw/）：查詢其他中央與地方政府補助。
